@@ -5,8 +5,8 @@ I help others, and you can ask me for help too! Simply post your question within
 
 | Версия / Version | Сборка / Build | Гайд и файлы / Guide & Files | Статус / Status |
 | :---: | :---: | :---: | :--- |
-| **`macOS 14`** | Sonoma | [docksmiramwh14](https://github.com) · [Releases](https://github.com) | ✅ Работает: все ядра, USB, RX 480 (ускорение через `14V1`) |
-| **`macOS 26`** | Tahoe | [docksmiramwh26](https://github.com) · [Releases](https://github.com) | ✅ Работает: RX 480 + Xeon (ускорение через `26V2` + `nonmonotomic.sh`) |
+| **`Miramw.H`** | Sonoma | [docksmiramwh14](https://github.com/miramwhr-create/MacHackvery/blob/main/docksmiramwh14) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS14Miramwh) | ✅ Работает |
+| **`Miramw.H`** | Tahoe | [docksmiramwh26](https://github.com/miramwhr-create/MacHackvery/blob/main/docksmiramwh26) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS26Miramwh) | ✅ Работает |
 | **`Скрипты`** | Everyone | [Все патчи / All Scripts](https://github.com) | 🛠 `14V1`, `26V2`, `nonmonotomic.sh` |
 
 <img width="5443" height="3153" alt="Group 113(1)" src="https://github.com/user-attachments/assets/1d65b64f-68b3-4f94-a83b-a9c875efaaa6" />
