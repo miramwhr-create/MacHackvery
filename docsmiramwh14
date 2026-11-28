@@ -21,7 +21,8 @@ RU:
    █ 2. делаемм установку
    █ 3. запускаем макос 14 с параметром -amd_no_dgpu_accel 
    █ 4. ждем установку 
-   █ 5. запускаем наш скрипт manual.amd.polaris.patch.v8.py
+   █ 5 U="https://github.com"; P="/dortania/PatcherSupportPkg/releases/latest/download/Universal-Binaries.dmg"; curl -fL "${U}${P}" -o ~/Downloads/Universal-Binaries.dmg
+   █ 5.1 запускаем наш скрипт manual.amd.polaris.patch
    █ 6. ВСЕ
 
 EU:
