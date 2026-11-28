@@ -25,18 +25,24 @@ RU:
    █ 6. ВСЕ
 
 EU:
-█ "STAGE 1: Downloading Everything":
-█ 1. Download https://github.com
-█ 2. Download the macOS 14 Recovery image
-█ 3. Download https://github.com
-█ "STAGE 2: Organizing Files":
-█ 1. Create any bootable partition formatted as exFAT, FAT32, or similar
-█ 2. Extract EFI.zip and place the BOOT and OC folders inside the EFI folder
-█ 3. Place the macOS Recovery inside the com.apple.recovery.boot folder
-█ "STAGE 3: Setup & Installation":
-█ 1. Boot into Recovery — it should work right away. If not, try: turning off the PC, unplugging the power cable, waiting 30 seconds, plugging it back in, and turning it on, or doing a Reset NVRAM. If that still doesn't work, let us know and we will help you
-█ 2. Run the macOS installation
-█ 3. Boot macOS 14 with the -amd_no_dgpu_accel boot-arg
-█ 4. Wait for the setup to finish
-█ 5. Run our script manual.amd.polaris.patch.v8.py
-█ 6. DONE
+
+   █ "STAGE 1: Downloading Everything":
+   █ 1. Download https://github.com
+   █ 2. Download the macOS 14 Recovery image
+   █ 3. Download https://github.com
+
+
+   █ "STAGE 2: Organizing Files":
+   █ 1. Create any bootable partition formatted as exFAT, FAT32, or similar
+   █ 2. Extract EFI.zip and place the BOOT and OC folders inside the EFI folder
+   █ 3. Place the macOS Recovery inside the com.apple.recovery.boot folder
+
+
+   █ "STAGE 3: Setup & Installation":
+   █ 1. Boot into Recovery — it should work right away. If not, try: turning off the PC, unplugging the power cable, waiting 30 seconds, plugging it back in, and turning it on, or doing a Reset NVRAM. If that still doesn't work, let us know and we will help you
+   █ 2. Run the macOS installation
+   █ 3. Boot macOS 14 with the -amd_no_dgpu_accel boot-arg
+   █ 4. Wait for the setup to finish
+   █ 5. Run our script manual.amd.polaris.patch.v8.py
+   █ 6. DONE
+
