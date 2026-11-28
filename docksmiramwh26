@@ -8,7 +8,8 @@ RU:
 
    █ 1. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/MacOS26Miramwh/EFI.zip
    █ 2. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/nonmonotomic.sh
-   █ 3. важно скачать версией какая у вас сейчас макос 26 .https://github.com/dortania/KdkSupportPkg/releases
+   █ 3. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/manual.amd.polaris.patch.26V2.py
+   █ 4. важно скачать версией какая у вас сейчас макос 26 https://github.com/dortania/KdkSupportPkg/releases
 
 
    █ :"2 ЭТАП РАЗЛОЖЕНИЕ":
@@ -27,9 +28,10 @@ RU:
 EU:
    █ 1. BEFORE STARTING, COMPLETE THE MACOS 14 GUIDE github.com
    █ :"STAGE 1: Downloading Everything":
-   █ 1. Download github.com
-   █ 2. Download github.com
-   █ 3. It is important to download the version matching your current macOS 26 github.com
+   █ 1. Download https://github.com/miramwhr-create/MacHackvery/releases/download/MacOS26Miramwh/EFI.zip
+   █ 2. Download https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/manual.amd.polaris.patch.26V2.py
+   █ 3. Download https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/nonmonotomic.sh
+   █ 4. It is important to download the version matching your current macOS 26 https://github.com/dortania/KdkSupportPkg/releases
 
 
    █ :"STAGE 2: Organizing Files":
