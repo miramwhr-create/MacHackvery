@@ -22,7 +22,7 @@ RU:
    █ 1. запустите макос с одним ядром с биоса и также параметр  -amd_no_dgpu_accel 
    █ 2. делаем ssh через телефон и запускаем nonmonotomic.sh а после manual.amd.polaris.patch.v8.py
    █ 4. если усепешно то перезапускаемся и делаем нормальные ядра и без -amd_no_dgpu_accel  если нет то сообщите нам и мы поможем
-   █ 6. ВСЕ
+   █ 5. ВСЕ
 
 EU:
    █ 1. BEFORE STARTING, COMPLETE THE MACOS 14 GUIDE github.com
@@ -43,5 +43,5 @@ EU:
    █ 1. Boot macOS with a single core enabled in BIOS and also with the -amd_no_dgpu_accel boot-arg
    █ 2. Connect via SSH from your phone and run nonmonotomic.sh, and then manual.amd.polaris.patch.v8.py
    █ 4. If successful, reboot, set the cores back to normal, and remove -amd_no_dgpu_accel; if not, let us know and we will help
-   █ 6. DONE
+   █ 5. DONE
 
