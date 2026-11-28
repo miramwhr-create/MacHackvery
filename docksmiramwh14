@@ -1,11 +1,42 @@
 DOCKS BY MIRAMWH
-ЖЕЛЕЗО:
    █ rx480
-	 █ 2660v2 / 1650v2
+   █ 2660v2 / 1650v2
    █ X79 pro v3
 RU:
-   █ скачиваем 
-	 █
-	 █
-	 █
+
+   █ :"1 ЭТАП установки всего":
+   █ 1. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/MacOS14Miramwh/EFI.zip
+   █ 2. скачиваем рекавери от макоса 14
+   █ 3. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/manual.amd.polaris.patch.v8.py
+
+
+   █ :"2 ЭТАП РАЗЛОЖЕНИЕ":
+   █ 1. делаем любой загрузочный раздел на xfat fat32 или других
+   █ 2. распаковываем efi и ложим boot и OC внутрь папки EFI
+   █ 3. ложим рекавери от макоса на com.apple.recovery.boot
+
+
+   █ :"3 ЭТАП CБОРКА":
+   █ 1. запускаем рекавери и скорее всего все получится, если нет то попробуйте: выключить компьютер отключить питания подождать пол минуты сделать птинаия и включить или же reset nvram, если не сработало то сообщайте нам мы вам поможеи
+   █ 2. делаемм установку
+   █ 3. запускаем макос 14 с параметром -amd_no_dgpu_accel 
+   █ 4. ждем установку 
+   █ 5. запускаем наш скрипт manual.amd.polaris.patch.v8.py
+   █ 6. ВСЕ
+
 EU:
+█ "STAGE 1: Downloading Everything":
+█ 1. Download https://github.com
+█ 2. Download the macOS 14 Recovery image
+█ 3. Download https://github.com
+█ "STAGE 2: Organizing Files":
+█ 1. Create any bootable partition formatted as exFAT, FAT32, or similar
+█ 2. Extract EFI.zip and place the BOOT and OC folders inside the EFI folder
+█ 3. Place the macOS Recovery inside the com.apple.recovery.boot folder
+█ "STAGE 3: Setup & Installation":
+█ 1. Boot into Recovery — it should work right away. If not, try: turning off the PC, unplugging the power cable, waiting 30 seconds, plugging it back in, and turning it on, or doing a Reset NVRAM. If that still doesn't work, let us know and we will help you
+█ 2. Run the macOS installation
+█ 3. Boot macOS 14 with the -amd_no_dgpu_accel boot-arg
+█ 4. Wait for the setup to finish
+█ 5. Run our script manual.amd.polaris.patch.v8.py
+█ 6. DONE
