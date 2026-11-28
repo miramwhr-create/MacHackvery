@@ -1,0 +1,47 @@
+DOCKS BY MIRAMWH
+   █ rx480
+   █ 2660v2 / 1650v2
+   █ X79 pro v3
+RU:
+   █ 1.ПЕРЕД НАЧАЛОМ СДЕЛАЙТЕ 14 макос https://github.com/miramwhr-create/MacHackvery/blob/main/docksmiramwh14
+   █ :"1 ЭТАП установки всего":
+
+   █ 1. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/MacOS26Miramwh/EFI.zip
+   █ 2. скачиваем https://github.com/miramwhr-create/MacHackvery/releases/download/EVERYONE/nonmonotomic.sh
+   █ 3. важно скачать версией какая у вас сейчас макос 26 .https://github.com/dortania/KdkSupportPkg/releases
+
+
+   █ :"2 ЭТАП РАЗЛОЖЕНИЕ":
+   █ 1. делаем на 14 макос доступ к SSH любым формам в настройках
+   █ 2. пордключитесь на телефоне и на пк к одной сети и скачайте termius(важно!)
+   █ 3. скачиваем 26
+   █ 3.1. установавливаем
+
+
+   █ :"3 ЭТАП CБОРКА":
+   █ 1. запустите макос с одним ядром с биоса и также параметр  -amd_no_dgpu_accel 
+   █ 2. делаем ssh через телефон и запускаем nonmonotomic.sh а после manual.amd.polaris.patch.v8.py
+   █ 4. если усепешно то перезапускаемся и делаем нормальные ядра и без -amd_no_dgpu_accel  если нет то сообщите нам и мы поможем
+   █ 6. ВСЕ
+
+EU:
+   █ 1. BEFORE STARTING, COMPLETE THE MACOS 14 GUIDE github.com
+   █ :"STAGE 1: Downloading Everything":
+   █ 1. Download github.com
+   █ 2. Download github.com
+   █ 3. It is important to download the version matching your current macOS 26 github.com
+
+
+   █ :"STAGE 2: Organizing Files":
+   █ 1. On macOS 14, enable SSH access in any way in the settings
+   █ 2. Connect your phone and PC to the same network and download Termius (important!)
+   █ 3. Download macOS 26
+   █ 3.1. Install it
+
+
+   █ :"STAGE 3: Setup & Assembly":
+   █ 1. Boot macOS with a single core enabled in BIOS and also with the -amd_no_dgpu_accel boot-arg
+   █ 2. Connect via SSH from your phone and run nonmonotomic.sh, and then manual.amd.polaris.patch.v8.py
+   █ 4. If successful, reboot, set the cores back to normal, and remove -amd_no_dgpu_accel; if not, let us know and we will help
+   █ 6. DONE
+
