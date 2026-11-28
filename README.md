@@ -5,7 +5,7 @@ I help others, and you can ask me for help too! Simply post your question within
 
 | Версия / Version | Сборка / Build | Гайд и файлы / Guide & Files | Статус / Status |
 | :---: | :---: | :---: | :--- |
-| **`EXO273`** | Sonoma | [docs](https://github.com/miramwhr-create/MacHackvery/blob/main/Docks.zip) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS14exo273) | ✅ DONE |
+| **`EXO273`** | Sonoma | [docs](https://github.com/miramwhr-create/MacHackvery/blob/main/DocsEXO27314.zip) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS14exo273) | ✅ DONE |
 | **`EXO273`** | Tahoe | [docs NOT]() · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS26exo273) | ⚠️ WORKING |
 | **`Miramw.H`** | Sonoma | [docs](https://github.com/miramwhr-create/MacHackvery/blob/main/docsmiramwh14) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS14Miramwh) | ✅ DONE |
 | **`Miramw.H`** | Tahoe | [docs](https://github.com/miramwhr-create/MacHackvery/blob/main/docsmiramwh26) · [Releases](https://github.com/miramwhr-create/MacHackvery/releases/tag/MacOS26Miramwh) | ✅ DONE |
