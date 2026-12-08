@@ -21,7 +21,7 @@ RU:
 
    █ :"3 ЭТАП CБОРКА":
    █ 1. запустите макос с одним ядром с биоса и также параметр  -amd_no_dgpu_accel 
-   █ 2. делаем ssh через телефон и запускаем nonmonotomic.sh а после manual.amd.polaris.patch.v8.py
+   █ 2. делаем ssh через телефон и запускаем nonmonotomic.sh а после manual.amd.polaris.patch.26V2.py
    █ 4. если усепешно то перезапускаемся и делаем нормальные ядра и без -amd_no_dgpu_accel  если нет то сообщите нам и мы поможем
    █ 5. ВСЕ
 
@@ -43,7 +43,7 @@ EU:
 
    █ :"STAGE 3: Setup & Assembly":
    █ 1. Boot macOS with a single core enabled in BIOS and also with the -amd_no_dgpu_accel boot-arg
-   █ 2. Connect via SSH from your phone and run nonmonotomic.sh, and then manual.amd.polaris.patch.v8.py
+   █ 2. Connect via SSH from your phone and run nonmonotomic.sh, and then manual.amd.polaris.patch.26V2.py
    █ 4. If successful, reboot, set the cores back to normal, and remove -amd_no_dgpu_accel; if not, let us know and we will help
    █ 5. DONE
 
